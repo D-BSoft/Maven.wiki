@@ -3,3 +3,9 @@ Welcome to the Maven wiki!#
 
 1. How to create Java project using maven template.
 
+http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/
+
+1. mvn archetype:generate -DgroupId=com.companyname.bank -DartifactId=consumerBanking -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+
+2. Move to parent directory of the project.
+mvn eclipse:eclipse
