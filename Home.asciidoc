@@ -7,5 +7,10 @@ http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/
 
 1. mvn archetype:generate -DgroupId=com.companyname.bank -DartifactId=consumerBanking -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
-2. Move to parent directory of the project.
+2. Move to parent directory of the project and type.
+
 mvn eclipse:eclipse
+
+3. Resource directory may not have been created. if not then follow below.
+
+Go to Configure build path of your Project. Under src\main tab add folder resources
